@@ -20,7 +20,7 @@ const translations = {
 
     // About
     about_title: "Qui suis-je ?",
-    about_role: "Responsable Médias Sociaux and Assistant de Communication",
+    about_role: "Responsable Médias Sociaux et Assistant de Communication",
     about_p1: "J'évolue aujourd'hui avec une <span class=\"highlight\">double casquette</span> qui fait ma force.",
     about_p2: "D'un côté, je suis <span class=\"highlight\">Responsable Médias Sociaux du Groupe Megaprint</span>, où je pilote la stratégie digitale de 4 marques : <strong>Megaprint, Megapower, Slimmo et La Résidence Fenofitia</strong>. Création de contenu, animation de communautés, campagnes : je gère leur visibilité au quotidien.",
     about_p3: "De l'autre, je suis <span class=\"highlight\">Assistant de Communication à la Concertation des Sociétés Civiles Malagasy</span>, où je mets mes compétences au service de l'engagement citoyen et des initiatives à impact.",
@@ -30,7 +30,7 @@ const translations = {
     // Experiences
     exp_title: "Mes Expériences",
     exp_megaprint_role: "Responsable Médias Sociaux Megaprint",
-    exp_megaprint_1: "Stratégie de contenu pour l'impression and signalétique",
+    exp_megaprint_1: "Stratégie de contenu pour l'impression et signalétique",
     exp_megaprint_2: "Création de visuels produits et réalisations clients",
     exp_megaprint_3: "Animation Facebook / LinkedIn et génération de leads B2B",
 
@@ -41,7 +41,7 @@ const translations = {
 
     exp_slimmo_role: "Responsable Médias Sociaux SLIMMO",
     exp_slimmo_1: "Développement de l'identité de marque lifestyle",
-    exp_slimmo_2: "Contenus créatifs, Reels et tendances TikTok / FB",
+    exp_slimmo_2: "Contenus créatifs, Reels et tendances  Facebooko / Instagram",
     exp_slimmo_3: "Animation de communauté jeune et engagement",
 
     exp_fenofitia_role: "Responsable Médias Sociaux La Résidence Fenofitia",
@@ -90,17 +90,17 @@ const translations = {
     filter_videos: "Vidéos",
 
     // Category Section Headings
-    section_visuals_heading: "📷 Contenus Visuels and Graphiques",
+    section_visuals_heading: "📷 Contenus Visuels et Graphiques",
     section_videos_heading: "🎬 Réalisations Vidéo",
 
     // Folder Sub-Category Titles & Descriptions
-    folder_megaprint_title: "Megaprint - Impression and Signalétique",
+    folder_megaprint_title: "Megaprint - Impression et Signalétique",
     folder_megaprint_desc: "Réalisations graphiques, visuels d'impression grand format et supports de communication d'entreprise.",
 
     folder_megapower_title: "Megapower - Énergie Solaire",
     folder_megapower_desc: "Supports de sensibilisation et visuels pédagogiques sur l'autonomie énergétique solaire.",
 
-    folder_slimmo_title: "SLIMMO - Content and Lifestyle",
+    folder_slimmo_title: "SLIMMO - Content et Lifestyle",
     folder_slimmo_desc: "Visuels créatifs, visuels réseaux sociaux et campagnes d'engagement de marque.",
 
     folder_fenofitia_title: "La Résidence Fenofitia - Immobilier",
@@ -109,7 +109,7 @@ const translations = {
     folder_croixrouge_title: "Croix-Rouge Malagasy - Action Humanitaire",
     folder_croixrouge_desc: "Affiches de sensibilisation, appels d'offres, appels à volontaires et reportages terrain.",
 
-    folder_cscm_title: "CSCM - Plaidoyer and Engagement Citoyen",
+    folder_cscm_title: "CSCM - Plaidoyer et Engagement Citoyen",
     folder_cscm_desc: "Vidéos et contenus institutionnels pour la Concertation des Sociétés Civiles Malagasy.",
 
     folder_associations_title: "Projets Associatifs and Communautaires",
@@ -118,7 +118,7 @@ const translations = {
     folder_general_visuals_title: "Affiches and Publications Générales",
     folder_general_visuals_desc: "Conceptions graphiques et créations visuelles multicanales.",
 
-    folder_general_videos_title: "Vidéos Générales and Reportages",
+    folder_general_videos_title: "Vidéos Générales et Reportages",
     folder_general_videos_desc: "Capsules vidéo, portraits et documentaires terrain.",
 
     // UI Buttons & Modals
@@ -297,7 +297,7 @@ const visualItems = [
     folderKey: 'folder_megaprint',
     brand: 'Megaprint',
     src: 'img/Megaprint/video & (1).jpg',
-    titleFR: 'Signalétique and Habillage de Véhicules',
+    titleFR: 'Signalétique et Habillage de Véhicules',
     titleEN: 'Signage and Vehicle Wrapping',
     descFR: 'Création visuelle pour la communication visuelle grand format et habillage de véhicules d\'entreprise.',
     descEN: 'Visual design for large-format visual communication and corporate vehicle wrapping.'
@@ -307,7 +307,7 @@ const visualItems = [
     folderKey: 'folder_megaprint',
     brand: 'Megaprint',
     src: 'img/Megaprint/video & (3).jpg',
-    titleFR: 'Impression Grand Format and Signalétique',
+    titleFR: 'Impression Grand Format et Signalétique',
     titleEN: 'Large Format Printing and Signage',
     descFR: 'Visuel promotionnel mettant en valeur les solutions d\'impression numérique et offset.',
     descEN: 'Promotional visual showcasing digital and offset printing solutions.'
@@ -339,7 +339,7 @@ const visualItems = [
     folderKey: 'folder_megapower',
     brand: 'Megapower',
     src: 'img/megapower/video & (6).jpg',
-    titleFR: 'Équipements Solaires and Vulgarisation',
+    titleFR: 'Équipements Solaires et Vulgarisation',
     titleEN: 'Solar Equipment and Outreach',
     descFR: 'Contenu de vulgarisation technique sur les installations de panneaux solaires.',
     descEN: 'Technical outreach content regarding solar panel installations.'
@@ -405,7 +405,7 @@ const visualItems = [
     folderKey: 'folder_associations',
     brand: 'Challenge for Kids',
     src: 'img/cfk1.jpg',
-    titleFR: 'Campagne Éducative and Événements',
+    titleFR: 'Campagne Éducative et Événements',
     titleEN: 'Educational Campaign and Events',
     descFR: 'Visuel promotionnel pour des activités éducatives et événements destinés aux familles.',
     descEN: 'Promotional visual for educational activities and family events.'
@@ -425,7 +425,7 @@ const visualItems = [
     folderKey: 'folder_associations',
     brand: 'ISIC',
     src: 'img/cfk.jpg',
-    titleFR: 'Événement Académique and Cinéma',
+    titleFR: 'Événement Académique et Cinéma',
     titleEN: 'Academic and Cinema Event',
     descFR: 'Conception d\'affiche promotionnelle pour les événements et la coordination logistique.',
     descEN: 'Promotional poster design for academic events and logistics coordination.'
@@ -447,7 +447,7 @@ const visualItems = [
     folderKey: 'folder_general_visuals',
     brand: 'Croix-Rouge Malagasy',
     src: 'img/3.jpg',
-    titleFR: 'Affiche de Recrutement and Secourisme',
+    titleFR: 'Affiche de Recrutement et Secourisme',
     titleEN: 'Recruitment and First Aid Poster',
     descFR: 'Création graphique pour la promotion de l\'engagement bénévole.',
     descEN: 'Graphic design promoting volunteer engagement.'
@@ -467,7 +467,7 @@ const visualItems = [
     folderKey: 'folder_general_visuals',
     brand: 'Croix-Rouge Malagasy',
     src: 'img/5.jpg',
-    titleFR: 'Affiche de Prévention and Sensibilisation',
+    titleFR: 'Affiche de Prévention et Sensibilisation',
     titleEN: 'Prevention and Awareness Poster',
     descFR: 'Affiche communautaire diffusée dans le cadre de campagnes sociales.',
     descEN: 'Community poster distributed as part of social campaigns.'
@@ -487,7 +487,7 @@ const visualItems = [
     folderKey: 'folder_general_visuals',
     brand: 'Communication Visuelle',
     src: 'img/video & (4).jpg',
-    titleFR: 'Infographie and Supports Pédagogiques',
+    titleFR: 'Infographie et Supports Pédagogiques',
     titleEN: 'Infographic and Educational Media',
     descFR: 'Mise en page d\'informations clés pour une meilleure compréhension du public.',
     descEN: 'Key information layout for enhanced public understanding.'
@@ -520,7 +520,7 @@ const visualItems = [
     folderKey: 'folder_fenofitia',
     brand: 'La Résidence Fenofitia',
     src: 'img/fenofitia/Copie de ffb20f (1).jpg',
-    titleFR: 'Cadre de Vie and Résidence Fenofitia',
+    titleFR: 'Cadre de Vie et Résidence Fenofitia',
     titleEN: 'Fenofitia Living Environment and Residence',
     descFR: 'Visuel promotionnel valorisant les appartements meublés et le cadre de vie.',
     descEN: 'Promotional visual highlighting furnished apartments and living environment.'
@@ -540,7 +540,7 @@ const visualItems = [
     folderKey: 'folder_fenofitia',
     brand: 'La Résidence Fenofitia',
     src: 'img/fenofitia/Copie de ffb20f (3).jpg',
-    titleFR: 'Séjour and Hébergement Fenofitia',
+    titleFR: 'Séjour et Hébergement Fenofitia',
     titleEN: 'Fenofitia Accommodations and Stay',
     descFR: 'Visuel de communication immobilière et réservation de séjours.',
     descEN: 'Real estate communication visual for stay reservations.'
@@ -550,7 +550,7 @@ const visualItems = [
     folderKey: 'folder_fenofitia',
     brand: 'La Résidence Fenofitia',
     src: 'img/fenofitia/Copie de ffb20f (4).jpg',
-    titleFR: 'Vue and Architecture Résidence Fenofitia',
+    titleFR: 'Vue et Architecture Résidence Fenofitia',
     titleEN: 'Fenofitia Architecture and View',
     descFR: 'Valorisation architecturale et environnementale de la résidence.',
     descEN: 'Architectural and environmental highlight of the residence.'
@@ -612,7 +612,7 @@ const visualItems = [
     folderKey: 'folder_megapower',
     brand: 'Megapower',
     src: 'img/megapower/megapower-deye.jpg',
-    titleFR: 'Onduleur and Batterie Deye',
+    titleFR: 'Onduleur et Batterie Deye',
     titleEN: 'Deye Inverter and Battery',
     descFR: 'Visuel de promotion pour l\'association onduleur et batterie solaire Deye.',
     descEN: 'Promotional visual for Deye solar inverter and battery system.'
@@ -644,7 +644,7 @@ const visualItems = [
     folderKey: 'folder_megaprint',
     brand: 'Megaprint',
     src: 'img/Megaprint/Copie de éTIQUETTEs (1).jpg',
-    titleFR: 'Conception d\'Étiquettes and Packaging 1',
+    titleFR: 'Conception d\'Étiquettes et Packaging 1',
     titleEN: 'Label and Packaging Design 1',
     descFR: 'Création graphique d\'étiquettes personnalisées pour emballages et bouteilles.',
     descEN: 'Graphic creation of custom labels for packaging and bottles.'
@@ -734,7 +734,7 @@ const visualItems = [
     folderKey: 'folder_megaprint',
     brand: 'Megaprint',
     src: 'img/Megaprint/Finition.jpg',
-    titleFR: 'Finition and Découpe d\'Impression',
+    titleFR: 'Finition et Découpe d\'Impression',
     titleEN: 'Printing Finishing and Cutting',
     descFR: 'Visuel mettant en avant les travaux de finition et découpe de précision Megaprint.',
     descEN: 'Visual highlighting precision finishing and cutting at Megaprint.'
@@ -744,7 +744,7 @@ const visualItems = [
     folderKey: 'folder_megaprint',
     brand: 'Megaprint',
     src: 'img/Megaprint/off7.jpg',
-    titleFR: 'Impression Offset and Qualité',
+    titleFR: 'Impression Offset et Qualité',
     titleEN: 'Offset Printing and Quality',
     descFR: 'Présentation des solutions d\'impression offset pour grands tirages.',
     descEN: 'Presentation of offset printing solutions for large runs.'
@@ -754,7 +754,7 @@ const visualItems = [
     folderKey: 'folder_megaprint',
     brand: 'Megaprint',
     src: 'img/Megaprint/PAO.jpg',
-    titleFR: 'Studio PAO and Design Graphique',
+    titleFR: 'Studio PAO et Design Graphique',
     titleEN: 'DTP Studio and Graphic Design',
     descFR: 'Mise en page et préparation des fichiers d\'impression au studio PAO.',
     descEN: 'Layout and file preparation for printing at DTP studio.'
@@ -818,7 +818,7 @@ const visualItems = [
     folderKey: 'folder_general_visuals',
     brand: 'Communication Visuelle',
     src: 'img/20261002_134033.jpg',
-    titleFR: 'Shooting Photo and Production Terrain',
+    titleFR: 'Shooting Photo et Production Terrain',
     titleEN: 'Photo Shoot and Field Production',
     descFR: 'Prise de vue terrain et documentation visuelle pour projet de communication.',
     descEN: 'Field photo shoot and visual documentation for communication project.'
@@ -897,7 +897,7 @@ const videoItems = [
     brand: 'Croix-Rouge Malagasy',
     src: 'videos/croix rouge/2.mp4',
     poster: 'img/croixrouge/3.jpg',
-    titleFR: 'Portrait and Storytelling Volontaire',
+    titleFR: 'Portrait et Storytelling Volontaire',
     titleEN: 'Volunteer Portrait and Storytelling',
     descFR: 'Reportage vidéo mettant à l\'honneur l\'engagement des volontaires sur le terrain.',
     descEN: 'Video report honoring the dedication of volunteers on the ground.'
@@ -934,7 +934,7 @@ const videoItems = [
     brand: 'Croix-Rouge Malagasy',
     src: 'videos/2.mp4',
     poster: 'img/croixrouge/3.jpg',
-    titleFR: 'Actions Bénévoles and Témoignages',
+    titleFR: 'Actions Bénévoles et Témoignages',
     titleEN: 'Volunteer Actions and Testimonials',
     descFR: 'Capsule vidéo capturant l\'impact des bénévoles auprès des communautés.',
     descEN: 'Video clip capturing volunteer impact within communities.'
@@ -956,7 +956,7 @@ const videoItems = [
     brand: 'La Résidence Fenofitia',
     src: 'videos/5.mp4',
     poster: 'img/photopdp.jpg',
-    titleFR: 'Visite Immersive and Cadre de Vie',
+    titleFR: 'Visite Immersive et Cadre de Vie',
     titleEN: 'Immersive Tour and Living Space',
     descFR: 'Aperçu des espaces de vie et commodités de la Résidence Fenofitia.',
     descEN: 'Overview of living spaces and amenities at Residence Fenofitia.'
